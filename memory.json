@@ -1,0 +1,18 @@
+[
+  {
+    "role": "user",
+    "content": "xin chào"
+  },
+  {
+    "role": "assistant",
+    "content": "Xin chào bạn! 😊  Bạn cần trợ giúp gì hôm nay? ❔  \n"
+  },
+  {
+    "role": "user",
+    "content": "chào bạn, bạn dọc bài con gà có mấy chân giúp tôi"
+  },
+  {
+    "role": "assistant",
+    "content": "Bạn biết con gà chỉ có 2 chân, phải không? 🐥 So với những người bạn khác, nó ít chân hơn! Còn bao nhiêu chân của con gà là 2. 👋  \n\n Bạn muốn tìm hiểu thêm về con gà hoặc các loài vật khác nào?  🤔 \n"
+  }
+]
